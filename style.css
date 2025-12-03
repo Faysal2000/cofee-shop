@@ -401,3 +401,212 @@ a {
   bottom: 0;
 }
 /*Footer End*/
+
+/*  Responvice*/
+@media (max-width: 992px) {
+  .container {
+    max-width: 75%;
+  }
+
+  #header .navbar {
+    height: auto;
+    padding: 10px 0;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #header .navbar .logo {
+    width: 220px;
+  }
+
+  #header .navbar ul li a {
+    margin: 0 10px;
+    font-size: 14px;
+  }
+
+  /* قسم الهوم */
+  #home .home-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding-top: 110px; /* بسبب الهيدر الثابت */
+  }
+
+  #home .home-content .content-text h1 {
+    font-size: 50px;
+  }
+
+  #home .home-content .content-text h3 {
+    margin-top: 10px;
+  }
+
+  #home .home-content img {
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  #home {
+    background-size: cover;
+    background-position: center;
+  }
+
+  /* about */
+  #about .container .row {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  #about .container .row .about-content p {
+    padding-right: 0;
+  }
+
+  /* menu */
+  #menu .row {
+    grid-template-columns: 1fr;
+  }
+
+  /* testimonials 3 أعمدة -> 2 */
+  #testimonials .container .row .col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* contact */
+  #contact .row {
+    grid-template-columns: 1.5fr 1.2fr;
+  }
+
+  /* footer */
+  #footer .footer-top .row {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+/* =========================
+   2) شاشات موبايل (تابلت عمودي و أصغر)
+   ========================= */
+@media (max-width: 768px) {
+  /* الهيدر */
+  #header .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #header .navbar ul li a {
+    margin: 5px 8px;
+    font-size: 13px;
+  }
+
+  /* الهوم */
+  #home .home-content {
+    min-height: auto;
+    padding: 120px 0 40px;
+  }
+
+  #home .home-content .content-text h1 {
+    font-size: 38px;
+  }
+
+  #home .home-content .content-text h3 {
+    font-size: 18px;
+  }
+
+  #home .home-content .content-text p {
+    font-size: 16px;
+  }
+
+  #home .home-content .content-text .btn {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+
+  /* about */
+  #about,
+  #menu,
+  #testimonials,
+  #contact,
+  #footer .footer-top {
+    padding: 3.5rem 0;
+  }
+
+  /* menu – خلي الأيتيم يلف تحت بعضه بدل ما يضيق */
+  #menu .row .col .item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  #menu .row .col .item img {
+    margin: 0 0 10px 0;
+  }
+
+  #menu .row .col .item .details {
+    margin-left: 0;
+  }
+
+  #menu .row .col .item .price {
+    border-left: none;
+    border-top: 1px solid #eee;
+    width: 100%;
+    margin-top: 10px;
+    padding-top: 10px;
+    text-align: center;
+  }
+
+  /* testimonials 2 أعمدة -> 1 */
+  #testimonials .container .row .col {
+    grid-template-columns: 1fr;
+  }
+
+  #testimonials .container .row .col .item {
+    margin-top: 2rem;
+  }
+
+  /* contact عمود واحد */
+  #contact .row {
+    grid-template-columns: 1fr;
+  }
+
+  #contact .map {
+    margin-top: 1.5rem;
+    height: 250px;
+  }
+
+  #contact .map iframe {
+    height: 100%;
+  }
+
+  /* footer عمود واحد */
+  #footer .footer-top .row {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  #footer .footer-top .row .col ul li i {
+    margin-right: 0;
+    margin-left: 5px;
+  }
+}
+
+/* =========================
+   3) شاشات صغيرة جداً (موبايل أصغر من 480px)
+   ========================= */
+@media (max-width: 480px) {
+  .heading h2 {
+    font-size: 28px;
+  }
+
+  .heading span {
+    font-size: 16px;
+  }
+
+  #home .home-content .content-text h1 {
+    font-size: 30px;
+  }
+
+  #home .home-content .content-text p {
+    font-size: 14px;
+  }
+
+  #contact .row .contact-content h3 {
+    font-size: 26px;
+  }
+}
